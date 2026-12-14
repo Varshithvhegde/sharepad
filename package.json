@@ -11,6 +11,7 @@
   "dependencies": {
     "@supabase/ssr": "^0.12.4",
     "@supabase/supabase-js": "^2.112.3",
+    "@vercel/analytics": "^2.0.1",
     "aws4fetch": "^1.0.20",
     "bcryptjs": "^3.0.3",
     "katex": "^0.18.4",
