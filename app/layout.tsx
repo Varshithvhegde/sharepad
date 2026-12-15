@@ -8,6 +8,7 @@ import {
   Kalam,
   Source_Serif_4,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const kalam = Kalam({
@@ -134,6 +135,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <AnalyticsRouteGuard />
         </Suspense>
         {children}
+        <Analytics />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
